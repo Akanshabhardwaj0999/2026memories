@@ -1,6 +1,6 @@
 /* ==========================================================
    An Envelope Full of Our 2026 Memories
-   A story of Deon & Akshuuuu
+   A story of Deon & Akshuuu
 
    1 Things you can edit    5 Sparkles, hearts, confetti
    2 Drawing helpers        6 Music
@@ -19,7 +19,7 @@
 const GALLERY = [
   { photo: "", scene: "cafeteria", caption: "Office lunch club",     back: "Sirf do members. Entry closed. 😌" },
   { photo: "", scene: "street",    caption: "Random walks",          back: "Jaana kahin nahi tha, bas chalna tha. ❤️" },
-  { photo: "", scene: "may",       caption: "The Akshuuuu mug",      back: "It's not just a mug, it's a memory. 🥹" },
+  { photo: "", scene: "may",       caption: "The Akshuuu mug",      back: "It's not just a mug, it's a memory. 🥹" },
   { photo: "", scene: "nightwalk", caption: "Night walks",           back: "Streetlights, thandi hawa aur hamari baatein. ✨" },
   { photo: "", scene: "sky",       caption: "Bas aise hi baithkar",  back: "Kuch baatein aasmaan ne bhi suni hongi. 🌙" },
   { photo: "", scene: "hug",       caption: "Finally!",              back: "Bahuttt zyada happy wala din. 🤗" }
@@ -46,8 +46,8 @@ const MONTHS = [
     story: ["March mein pata nahi kya hua, suddenly mera behaviour change ho gaya aur maine sab mess up kar diya. Maybe things could have been handled differently. I am genuinely sorry for the things that hurt you. I never wanted our friendship to feel bad. Some months teach us lessons, and March was one of those."] },
   { id: "apr", name: "April", title: "A Little Mystery 🌸", caption: "Kuch toh gossip hua hoga", mood: "#fad9e0", card: "#fde6ea",
     story: ["April ke baare mein honestly mujhe zyada kuch yaad nahi hai. 😂 But I think achha hi hoga wo month, kyunki hum office mein toh saath the! Maybe kuch normal office days, lunch, gossip aur random baatein."] },
-  { id: "may", name: "May", title: "Akshuuuu's Birthday 🎂", caption: "Best mug ever", mood: "#ffe0c2", card: "#fffdf6", hearts: true, confetti: true,
-    story: ["Mayyy! My birthday month! I still remember you wished me at exactly 12 AM. And that customized mug with 'Akshuuuu' written on it! 🥹❤️ I absolutely loved it. It's not just a mug, it's a memory I'll always cherish. Thank youuu for making my birthday special!"] },
+  { id: "may", name: "May", title: "Akshuuu's Birthday 🎂", caption: "Best mug ever", mood: "#ffe0c2", card: "#fffdf6", hearts: true, confetti: true,
+    story: ["Mayyy! My birthday month! I still remember you wished me at exactly 12 AM. And that customized mug with 'Akshuuu' written on it! 🥹❤️ I absolutely loved it. It's not just a mug, it's a memory I'll always cherish. Thank youuu for making my birthday special!"] },
   { id: "jun", name: "June", title: "Lost Memories 🌷", caption: "Ye photo kahan gayi?", mood: "#d6e8d8", card: "#e6f2e4",
     story: ["June ki memories thodi blur hain. Sorryyy! 😂 I don't remember exactly what happened, but I hope there were some beautiful little moments hidden in those days too."] },
   { id: "jul", name: "July", title: "The Emotional Goodbye 💔", caption: "Happy birthday... aur bye", mood: "#d5cdea", card: "#e6def5",
@@ -211,7 +211,7 @@ const SCENES = {
   hello: () => R(0, 0, 400, 300, "#fde6df") + at(200, 150, "a-spin", times(12, i => `<g transform="rotate(${i * 30})">${P("M0 0L-26-320H26Z", "#fff3e4")}</g>`)) +
     E(200, 292, 230, 34, "#d6e8d0") + plant(46, 280, 1.1) + plant(356, 280, 1.1) +
     D({ x: 140, y: 280, s: 1.12, look: 3, L: { to: [-38, -108], c: "a-wave" } }) + A({ x: 258, y: 280, s: 1.12, look: -3, mood: "laugh", d: -.8, R: { to: [38, -108], c: "a-wave", d: -.4 } }) +
-    floatHearts(200, 120, 4, 40) + move(136, 60, R(-36, -20, 72, 28, "#fff", 6, IK) + T(0, 1, "Deon", 23), 1, -4) + move(262, 60, R(-48, -20, 96, 28, "#fff", 6, IK) + T(0, 1, "Akshuuuu", 23), 1, 4),
+    floatHearts(200, 120, 4, 40) + move(136, 60, R(-36, -20, 72, 28, "#fff", 6, IK) + T(0, 1, "Deon", 23), 1, -4) + move(262, 60, R(-48, -20, 96, 28, "#fff", 6, IK) + T(0, 1, "Akshuuu", 23), 1, 4),
 
   jan: () => room("#fde0c6", "#e8c39c") + R(0, 0, 400, 54, "#d9506f") + times(10, i => P(`M${i * 40} 54h40v8a20 18 0 0 1-40 0Z`, i % 2 ? "#fff3ea" : "#f08fa5", IK)) +
     T(200, 38, "Food Court", 32, "#fff") + move(50, 124, C(0, 0, 25, "#fff", IK) + C(0, 0, 18, "#f6c667") + T(0, 8, "M", 24)) + T(50, 166, "Hauz Khas", 17) + move(344, 128, R(-34, -26, 68, 52, "#fff", 5, IK) + T(0, -6, "1 Jan", 20, "#b8425f") + T(0, 15, "2026", 20)) +
@@ -245,7 +245,7 @@ const SCENES = {
     balloon(36, 98, "#e8879d", 0) + balloon(366, 92, "#a78fd6", -1) + balloon(196, 88, "#f6c667", -2) + confetti(18) +
     D({ x: 88, y: 286, s: 1.1, look: 5, mood: "happy", R: { to: [44, -84], c: "a-give" } }) + A({ x: 322, y: 286, s: 1.1, look: -5, mood: "laugh", d: -.6, L: { to: [-25, -92], c: "a-wave" }, R: { to: [25, -92], c: "a-wave" } }) +
     R(196, 236, 88, 10, "#fff", 4, IK) + R(204, 246, 72, 54, "#e9defa", 0, IK) + cake(240, 236, .92) +
-    at(163, 188, "a-give", P("M32-15Q54-13 50 5 46 19 32 16", "none", 'stroke="#523729" stroke-width="10"') + P("M32-15Q54-13 50 5 46 19 32 16", "none", 'stroke="#fff" stroke-width="6"') + P("M-34-26H34V20Q34 28 26 28H-26Q-34 28-34 20Z", "#fff", IK) + T(0, 4, "AKSHUUUU", 13.5, "#b8425f") + move(0, 17, heart(.7))) +
+    at(163, 188, "a-give", P("M32-15Q54-13 50 5 46 19 32 16", "none", 'stroke="#523729" stroke-width="10"') + P("M32-15Q54-13 50 5 46 19 32 16", "none", 'stroke="#fff" stroke-width="6"') + P("M-34-26H34V20Q34 28 26 28H-26Q-34 28-34 20Z", "#fff", IK) + T(0, 4, "Akshuuu", 13.5, "#b8425f") + move(0, 17, heart(.7))) +
     move(158, 134, R(-33, -18, 66, 26, "#523729", 6) + T(0, 1, "12:00 AM", 15.5, "#ffe9a8")),
 
   jun: () => room("#dcecdc", "#bcd6bd", 250) + petals(9) +
@@ -290,7 +290,7 @@ const SCENES = {
     const ludo = [["#e5676f", -1, -1], ["#6fb98f", 1, -1], ["#f4c04e", -1, 1], ["#6b9fd8", 1, 1]].map(([f, a, b]) => R(a < 0 ? -36 : 10, b < 0 ? -36 : 10, 26, 26, f) + C(a * 23, b * 23, 9, "#fff") + C(a * 23, b * 23, 4.5, f, IK)).join("");
     return R(0, 0, 400, 300, "#dbe6f7") + P("M212 0H400V300H188Z", "#fde0e4") + P("M212 0 188 300", "none", 'stroke="#fff" stroke-width="7"') +
       D({ x: 84, y: 292, s: 1.08, look: 4, mood: "laugh", L: { to: [-22, -62], c: "a-type" }, R: { to: [22, -62], c: "a-type", d: -.2 } }) + A({ x: 316, y: 292, s: 1.08, look: -4, mood: "laugh", d: -1, L: { to: [-22, -62], c: "a-type", d: -.3 }, R: { to: [36, -106], c: "a-wave" } }) +
-      video(32, "akshu", "Akshuuuu", "#fbd0d8") + video(264, "deon", "Deon", "#c5d6f2") +
+      video(32, "akshu", "Akshuuu", "#fbd0d8") + video(264, "deon", "Deon", "#c5d6f2") +
       R(14, 238, 372, 15, "#c98f64", 7, IK) + R(36, 253, 12, 60, "#c98f64", 0, IK) + R(352, 253, 12, 60, "#c98f64", 0, IK) + laptop(84, 237, "#b9cdea") + laptop(316, 237, "#f3b4c0") +
       at(200, 164, "a-bob", R(-41, -41, 82, 82, "#fff", 6, IK) + ludo + P("M-10-36V36M10-36V36M-36-10H36M-36 10H36", "none", 'stroke="#c9bdb2" stroke-width="1.5"') + move(0, 1, heart(1))) + T(200, 112, "Ludo time!", 23, "#b8425f") +
       at(200, 225, "a-pulse", move(0, 0, R(-11, -11, 22, 22, "#fff", 5, IK) + [[-5, -5], [5, -5], [0, 0], [-5, 5], [5, 5]].map(([a, b]) => C(a, b, 2, INK)).join(""), 1, 10)); },
@@ -329,8 +329,8 @@ const SCENES = {
     P("M0 224Q200 196 400 224V300H0Z", "#3f5a5c") + D({ x: 158, y: 268, s: 1.1, sit: true, back: true, tilt: 5, d: 0 }) + A({ x: 242, y: 268, s: 1.1, sit: true, back: true, tilt: -5, d: -1, R: { to: [36, -112], c: "a-give" } }) + benchBack(236) + benchSeat(236) + floatHearts(200, 116, 2, 30)
 };
 
-const LABELS = { hello: "Deon and Akshuuuu waving hello", cafeteria: "Two friends having lunch in the office cafeteria", street: "Two friends walking down a sunny street", nightwalk: "Two friends on a quiet night walk under streetlights", sky: "Two friends on a bench looking at the night sky",
-  jan: "Two friends laughing over aloo paratha and red chutney at a food court", feb: "Two friends working on laptops, then Akshuuuu going home with a suitcase", mar: "Akshuuuu by a rainy window holding a sorry letter", apr: "Two friends gossiping at their office desks", may: "Deon giving Akshuuuu a mug with her name on it, next to a birthday cake", jun: "A scrapbook with one photograph missing", jul: "A birthday cake, then two friends waving goodbye outside an office", aug: "Akshuuuu in a yellow frock waits by the road, a white car arrives and she gets in", hug: "Two friends hugging in the sunshine", sep: "Two friends talking on the phone", oct: "Two friends on a video call on their laptops, playing ludo", nov: "Two friends sending each other Diwali gifts, then sitting on a bench under autumn trees", dec: "Two friends walking towards fireworks under a night sky" };
+const LABELS = { hello: "Deon and Akshuuu waving hello", cafeteria: "Two friends having lunch in the office cafeteria", street: "Two friends walking down a sunny street", nightwalk: "Two friends on a quiet night walk under streetlights", sky: "Two friends on a bench looking at the night sky",
+  jan: "Two friends laughing over aloo paratha and red chutney at a food court", feb: "Two friends working on laptops, then Akshuuu going home with a suitcase", mar: "Akshuuu by a rainy window holding a sorry letter", apr: "Two friends gossiping at their office desks", may: "Deon giving Akshuuu a mug with her name on it, next to a birthday cake", jun: "A scrapbook with one photograph missing", jul: "A birthday cake, then two friends waving goodbye outside an office", aug: "Akshuuu in a yellow frock waits by the road, a white car arrives and she gets in", hug: "Two friends hugging in the sunshine", sep: "Two friends talking on the phone", oct: "Two friends on a video call on their laptops, playing ludo", nov: "Two friends sending each other Diwali gifts, then sitting on a bench under autumn trees", dec: "Two friends walking towards fireworks under a night sky" };
 
 const sceneSVG = key => `<svg class="scene" viewBox="0 0 400 300" role="img" aria-label="${LABELS[key]}">${SCENES[key]()}</svg>`;
 
